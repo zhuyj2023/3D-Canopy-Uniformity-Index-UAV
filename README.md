@@ -8,7 +8,7 @@ Conventional 2D UAV remote sensing primarily captures the spectral response of t
 The repository implements an **Ensemble Active Learning (AL)** strategy combined with **advanced feature selection** (Random Forest & mRMR) to achieve robust cross-year estimation of key physiological traits and yield.
 ## Key Features of the Codebase
 - **Hybrid Feature Selection**: Combines Random Forest importance with mRMR (Minimum Redundancy Maximum Relevance) to select the most informative 3D and spectral features.
-- **Ensemble Active Learning**: Integrates multiple querying strategies (`ideal`, `greedy_x`, `greedy
+- **Ensemble Active Learning**: Integrates multiple querying strategies (`ideal`, `greedy_x`, `greedy_xy`, `qbc`, `irdm`) with inverse-distance weighting to minimize labeling costs and maximize cross-year prediction accuracy.
 ## Directory Structure
 ```text
 .
