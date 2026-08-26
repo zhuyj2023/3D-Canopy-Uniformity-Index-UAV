@@ -12,18 +12,18 @@ The repository implements an **Ensemble Active Learning (AL)** strategy combined
 ## Directory Structure
 ```text
 .
-├── data/                       # Data Directory
-│   ├── 2021全年.csv            # Training data (2021)
-│   └── 2022全年.csv            # Testing data (2022)
+├── data/                      # Dain Directory
+│   ├── 2021.csv               # Training data (2021)
+│   └── 2022.csv               # Testing data (2022)
 │
-├── results/                    # Output Directory for Results
+├── results/                   # Output Directory for Results
 │   ├── *_rf_fs.csv            # Random Forest Feature Selection results
 │   ├── *_mrmr_fs.csv          # mRMR Feature Selection results
 │   └── *_FS+EM_result.csv     # Final Ensemble Model metrics
 │
-── main_script.py              # Main entry point (Your code)
-│                               # Contains: evaluate_model, feature selection loop
+── main.ipynb                  # Main code
+│                              # Contains: evaluate_model, feature selection loop
 │
-── utils.py                    # (Optional) Utility functions
+── ideal.py                    # Utility functions
 │
-└── README.md                   # Project documentation
+└── README.md                  # Project documentation
