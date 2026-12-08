@@ -1,2 +1,2 @@
-model,n_splits,mean_R2,mean_RMSE
-B_2D_direct20,100,0.6046483699571518,1256.7935879259564
+model,n_splits,mean_R2
+B_2D_direct20,100,0.6046483699571518

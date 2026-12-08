@@ -21,7 +21,6 @@ REFERENCE = "final_s2"
 EQUAL = "equal_weights"
 OFFICIAL = (REFERENCE, "gray64", "voxel26mm", EQUAL)
 META = ["split", "ID", "Plot_ID", "S", "partition", "yield", "yield_pred"]
-METRICS = ["R2", "RMSE"]
 ARCHIVED_KEYS = ["split", "preset", "model", "Plot_ID"]
 SELECTION_KEYS = ["split", "position"]
 
@@ -136,25 +135,13 @@ def sum_up(predictions):
     for scenario in scenario_order:
         subset = scenarios.get_group(scenario)
         comparison = baseline.loc[subset.split]
-        row = dict(scenario=scenario, n_splits=len(subset), n_test_plots=17)
-        stage_plots = plots.loc[plots.scenario.eq(scenario)]
-        pooled = stage_plots.groupby("Plot_ID", as_index=False).agg(observed=("observed", "first"),
-                                                                     predicted=("predicted", "mean"))
-        row["n_pooled_plots"] = len(pooled)
-        pooled_scores = performance(pooled)
-        pair = subset[["scenario", "split"]].copy()
-        for metric in METRICS:
-            delta = pd.Series(subset[metric].to_numpy() - comparison[metric].to_numpy())
-            lower, upper = confidence(delta)
-            row.update({f"mean_{metric}": subset[metric].mean(),
-                        f"reference_{metric}": comparison[metric].mean(),
-                        f"delta_{metric}": delta.mean(), f"{metric}_CI95_low": lower,
-                        f"{metric}_CI95_high": upper, f"pooled_{metric}": pooled_scores[metric]})
-            pair[f"{metric}_alternate"] = subset[metric].to_numpy()
-            pair[f"{metric}_reference"] = comparison[metric].to_numpy()
-            pair[f"delta_{metric}"] = delta.to_numpy()
-        rows.append(row)
-        differences.append(pair)
+        difference = subset.R2.to_numpy() - comparison.R2.to_numpy()
+        lower, upper = confidence(pd.Series(difference))
+        rows.append(dict(scenario=scenario, n_splits=len(subset), n_test_plots=17,
+                         mean_R2=subset.R2.mean(), reference_R2=comparison.R2.mean(),
+                         delta_R2=difference.mean(), R2_CI95_low=lower, R2_CI95_high=upper))
+        differences.append(subset[["scenario", "split"]].assign(
+            R2_alternate=subset.R2.to_numpy(), R2_reference=comparison.R2.to_numpy(), delta_R2=difference))
     return {"summary.csv": pd.DataFrame(rows), "scores_by_split.csv": by_split,
             "scores_by_stage_and_split.csv": by_stage,
             "paired_deltas_by_split.csv": pd.concat(differences, ignore_index=True),

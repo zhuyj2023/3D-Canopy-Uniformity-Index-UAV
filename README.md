@@ -46,17 +46,17 @@ The archived LCC median CGI weight is 0.5634958516221853. The revised manuscript
 - Each of the five EAL members queries 50 development plot-stage records. Ensemble weights are normalized inverse training RMSE. Figure 4 compares EAL with a single random model using the same full predictor columns for each feature set. The budget-matched random ensemble preserves the stage allocations and overlap between member queries. Figure 5 compares requested feature counts of 4, 8, 12 and 16 using grouped inner validation.
 - CGI uses AGB, PNC and LCC, with signed LASSO coefficients scaled by the sum of their absolute values. All spatial methods use split-specific point-level estimates. The 3D extraction uses a 1.3 × 1.3 × 1.0 cm voxel grid, 256 occupied gray levels, 13 directions, and bounds checking. The 2D comparator uses four directions and shifted 3×3 windows on a 1.3 cm grid. Texture standardization uses development plots separately for each split and stage.
 - The pooled-stage 3DUI screening rule ranks 144 candidates by absolute Pearson correlation with measured yield, using three stages pooled over unique queried development plots. It retains 20 trait–formula pairs. The matched 2D comparator applies those same pairs to the 2D base metrics.
-- Figure 7 fits a separate random forest per stage and averages a plot's three stage predictions before scoring each split. The direct forecast uses the same stage average. The 56-plot scores average each physical plot's repeated holdout predictions and score it once. Figure 7d pairs model scores within each split and corrects intervals for repeated-split overlap.
+- Figure 7 fits a separate random forest per stage and averages a plot's three stage predictions before scoring each split. The direct forecast uses the same stage average. Table 8 reports the mean test R² across 100 splits. Figure 7b compares R² within each split and adjusts confidence intervals for overlap between splits.
 
-| Configuration | Mean test R², 100 splits | Mean RMSE (kg/ha) | Pooled R², 56 plots | Pooled RMSE (kg/ha) |
-| --- | ---: | ---: | ---: | ---: |
-| Direct forecast | 0.4479 | 1486.62 | 0.5105 | 1484.22 |
-| RF baseline | 0.3407 | 1601.34 | 0.5650 | 1399.15 |
-| RF + CGI | 0.5407 | 1346.68 | 0.6553 | 1245.37 |
-| RF + LiDAR geometry | 0.4902 | 1414.82 | 0.6055 | 1332.35 |
-| RF + height-layer means | 0.5787 | 1296.00 | 0.6520 | 1251.40 |
-| RF + matched 2D GLCM | 0.5855 | 1287.88 | 0.6589 | 1238.84 |
-| RF + 3DUI | 0.5903 | 1279.98 | 0.6550 | 1245.97 |
+| Configuration | Mean test R², 100 splits |
+| --- | ---: |
+| Direct forecast | 0.4479 |
+| RF baseline | 0.3407 |
+| RF + CGI | 0.5407 |
+| RF + LiDAR geometry | 0.4902 |
+| RF + height-layer means | 0.5787 |
+| RF + matched 2D GLCM | 0.5855 |
+| RF + 3DUI | 0.5903 |
 
 ## Data availability
 

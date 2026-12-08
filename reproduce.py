@@ -18,7 +18,7 @@ PLOTS = {
     "Fig4_2022_VI_TI_VITI_AL_training_selection": (3600, 2550),
     "Fig5_2022_VITI_AL_training_selection": (3600, 2550),
     "Fig6_2022_stage_dependent_3dui": (3900, 2550),
-    "Fig7_2022_yield_prediction_short_labels": (3900, 3000),
+    "Fig7_2022_yield_prediction_short_labels": (3900, 1650),
 }
 ILLUSTRATIONS = {
     "Fig1_study_area_and_sampling.png": (4023, 2369),

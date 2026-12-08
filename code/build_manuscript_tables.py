@@ -129,18 +129,16 @@ def table7(scores, path):
 
 
 def table8(path):
-    rows = [("Configuration", "Mean R²\n100 splits", "Mean RMSE\n(kg/ha)",
-             "Pooled R²\n56 plots", "Pooled RMSE\n(kg/ha)")]
+    rows = [("Configuration", "Mean R²\n100 splits")]
     records = read_records(path)
     if len(records) != len(MODEL_LABELS) or {row.get("label") for row in records} != set(MODEL_LABELS):
         raise ValueError(f"{path} must contain the full-precision seasonal summary of all seven final yield models")
     results = {row["label"]: row for row in records}
-    fields = ("mean_R2", "mean_RMSE", "pooled56_R2", "pooled56_RMSE")
     for model in MODEL_LABELS:
         row = results[model]
-        if int(float(row["n_splits"])) != 100 or int(float(row["pooled_plot_count"])) != 56:
-            raise ValueError(f"{model} must use 100 splits and 56 pooled holdout plots")
-        rows.append((model, *(fmt(float(row[field]), precision) for field, precision in zip(fields, (4, 2, 4, 2), strict=True))))
+        if int(float(row["n_splits"])) != 100:
+            raise ValueError(f"{model} must use 100 splits")
+        rows.append((model, fmt(float(row["mean_R2"]), 4)))
     return rows
 
 

@@ -235,13 +235,11 @@ def ranking_and_whole_plot_2d():
     plots = rows.groupby(["split", "model", "Plot_ID"], as_index=False)[["actual", "predicted"]].mean()
     scores = score_holdouts(plots, ["split", "model"], 17)
     verify_splits(scores, ["model"], 100)
-    summary = scores.groupby("model").agg(n_splits=("split", "size"), mean_R2=("R2", "mean"),
-                                           mean_RMSE=("RMSE", "mean"))
+    summary = scores.groupby("model").agg(n_splits=("split", "size"), mean_R2=("R2", "mean"))
     ranking = summary.loc[list(RANKING_RULES)]
     np.testing.assert_array_equal(ranking.mean_R2.agg(["min", "max"]).round(4), [.5799, .5903])
     whole_plot = summary.loc[[EARLIER_2D]]
-    np.testing.assert_array_equal(whole_plot[["mean_R2", "mean_RMSE"]].round({"mean_R2": 4, "mean_RMSE": 2}),
-                                  [[.6046, 1256.79]])
+    np.testing.assert_array_equal(whole_plot.mean_R2.round(4), [.6046])
     return ranking.reset_index(), whole_plot.reset_index()
 
 

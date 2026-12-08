@@ -18,7 +18,7 @@ Each setting ranks the eligible candidates by absolute Pearson correlation with 
 - [64-level base metrics](gray64_raw.csv.gz) and [coarse-voxel base metrics](voxel26mm_raw.csv.gz). Each contains the 16 unstandardized metrics for 16800 split–plot–stage records, keyed by `split` and `ID`.
 - [Extraction audit](extraction_audit.json). Where available, SHA-256 hashes link the native support manifest, packed trait-model batches, metadata, source tables and code. For the first split in each forest batch, the script regenerates all 168 reference texture panels and compares them with the archived reference.
 - The split manifest, yield EAL queries, base predictors, selected 3DUI records and reference forecasts are in [the main data folder](../) and [the yield data folder](../yield/).
-- [C4 output tables and stage forecasts](../../results/07_c4_parameter_sensitivity/). The summary reports mean held-out scores, paired changes and 95% confidence intervals. The output also records the 20 selected features per split and configuration and the scalers of both spatial variants.
+- [C4 output tables and stage forecasts](../../results/07_c4_parameter_sensitivity/). The summary reports mean held-out R², paired changes in R² and 95% confidence intervals. The output also records the 20 selected features per split and configuration and the scalers of both spatial variants.
 
 ## Reproduce
 
