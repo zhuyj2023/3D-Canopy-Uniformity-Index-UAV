@@ -70,7 +70,3 @@ The annual regression refits use [A. Bemporad's IDEAL v3.0](https://cse.lab.imtl
 .\.venv\Scripts\python.exe -X utf8 code/refit_fig4_reference_controls.py --workers 4
 .\.venv\Scripts\python.exe -X utf8 code/fit_fig4_fig5_al_training_selection.py --workers 4 --reference-scores rebuilt/results/01_fig4_fig5_trait_prediction/02_reference_models/fig4_scores_by_split.csv
 ~~~
-
-## 中文速查
-
-运行 `python reproduce.py` 可用随包数据重绘图3–7、生成表1–8并重算正文统计，图1–2随包提供原图。完整复现命令可重算图6相关性，并在100轮划分上重新拟合图7的七组模型和C4的四组参数设置。公开流程从小区×时期的处理后数据及归档预测开始。融合点云受实验室共享协议限制，从点云重新提取特征需要经授权的本地数据。
