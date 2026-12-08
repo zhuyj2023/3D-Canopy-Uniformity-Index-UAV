@@ -1,0 +1,9 @@
+Feature name,Definition
+T_ASM,Z_{ASM}: standardized angular second moment
+T_CON,Z_{CON}: standardized contrast
+T_ENT,Z_{ENT}: standardized entropy
+T_HOM,Z_{HOM}: standardized homogeneity
+T_ENT_CON,-0.5\times Z_{ENT}-0.5\times Z_{CON}
+T_ASM_CON,0.5\times Z_{ASM}-0.5\times Z_{CON}
+T_ASM_HOM,0.5\times Z_{ASM}+0.5\times Z_{HOM}
+T_ENT_HOM,-0.5\times Z_{ENT}+0.5\times Z_{HOM}

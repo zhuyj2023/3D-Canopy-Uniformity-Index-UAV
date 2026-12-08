@@ -1,0 +1,69 @@
+﻿feature,feature_family,trait,statistic,kind,definition
+3D__AGB_ASM,3D_texture_3DUI,AGB,ASM,3D GLCM base statistic,Train-standardized 3D GLCM ASM
+3D__AGB_CON,3D_texture_3DUI,AGB,CON,3D GLCM base statistic,Train-standardized 3D GLCM CON
+3D__AGB_ENT,3D_texture_3DUI,AGB,ENT,3D GLCM base statistic,Train-standardized 3D GLCM ENT
+3D__AGB_HOM,3D_texture_3DUI,AGB,HOM,3D GLCM base statistic,Train-standardized 3D GLCM HOM
+3D__PNC_ASM,3D_texture_3DUI,PNC,ASM,3D GLCM base statistic,Train-standardized 3D GLCM ASM
+3D__PNC_CON,3D_texture_3DUI,PNC,CON,3D GLCM base statistic,Train-standardized 3D GLCM CON
+3D__PNC_ENT,3D_texture_3DUI,PNC,ENT,3D GLCM base statistic,Train-standardized 3D GLCM ENT
+3D__PNC_HOM,3D_texture_3DUI,PNC,HOM,3D GLCM base statistic,Train-standardized 3D GLCM HOM
+3D__LCC_ASM,3D_texture_3DUI,LCC,ASM,3D GLCM base statistic,Train-standardized 3D GLCM ASM
+3D__LCC_CON,3D_texture_3DUI,LCC,CON,3D GLCM base statistic,Train-standardized 3D GLCM CON
+3D__LCC_ENT,3D_texture_3DUI,LCC,ENT,3D GLCM base statistic,Train-standardized 3D GLCM ENT
+3D__LCC_HOM,3D_texture_3DUI,LCC,HOM,3D GLCM base statistic,Train-standardized 3D GLCM HOM
+3D__CGI3_ASM,3D_texture_3DUI,CGI3,ASM,3D GLCM base statistic,Train-standardized 3D GLCM ASM
+3D__CGI3_CON,3D_texture_3DUI,CGI3,CON,3D GLCM base statistic,Train-standardized 3D GLCM CON
+3D__CGI3_ENT,3D_texture_3DUI,CGI3,ENT,3D GLCM base statistic,Train-standardized 3D GLCM ENT
+3D__CGI3_HOM,3D_texture_3DUI,CGI3,HOM,3D GLCM base statistic,Train-standardized 3D GLCM HOM
+3D__AGB_ENT_CON,3D_texture_3DUI,AGB,ENT_CON,Fixed 3DUI combination,-0.5 ENT -0.5 CON
+3D__AGB_ASM_CON,3D_texture_3DUI,AGB,ASM_CON,Fixed 3DUI combination,+0.5 ASM -0.5 CON
+3D__AGB_ASM_HOM,3D_texture_3DUI,AGB,ASM_HOM,Fixed 3DUI combination,+0.5 ASM +0.5 HOM
+3D__AGB_ENT_HOM,3D_texture_3DUI,AGB,ENT_HOM,Fixed 3DUI combination,-0.5 ENT +0.5 HOM
+3D__PNC_ENT_CON,3D_texture_3DUI,PNC,ENT_CON,Fixed 3DUI combination,-0.5 ENT -0.5 CON
+3D__PNC_ASM_CON,3D_texture_3DUI,PNC,ASM_CON,Fixed 3DUI combination,+0.5 ASM -0.5 CON
+3D__PNC_ASM_HOM,3D_texture_3DUI,PNC,ASM_HOM,Fixed 3DUI combination,+0.5 ASM +0.5 HOM
+3D__PNC_ENT_HOM,3D_texture_3DUI,PNC,ENT_HOM,Fixed 3DUI combination,-0.5 ENT +0.5 HOM
+3D__LCC_ENT_CON,3D_texture_3DUI,LCC,ENT_CON,Fixed 3DUI combination,-0.5 ENT -0.5 CON
+3D__LCC_ASM_CON,3D_texture_3DUI,LCC,ASM_CON,Fixed 3DUI combination,+0.5 ASM -0.5 CON
+3D__LCC_ASM_HOM,3D_texture_3DUI,LCC,ASM_HOM,Fixed 3DUI combination,+0.5 ASM +0.5 HOM
+3D__LCC_ENT_HOM,3D_texture_3DUI,LCC,ENT_HOM,Fixed 3DUI combination,-0.5 ENT +0.5 HOM
+3D__CGI3_ENT_CON,3D_texture_3DUI,CGI3,ENT_CON,Fixed 3DUI combination,-0.5 ENT -0.5 CON
+3D__CGI3_ASM_CON,3D_texture_3DUI,CGI3,ASM_CON,Fixed 3DUI combination,+0.5 ASM -0.5 CON
+3D__CGI3_ASM_HOM,3D_texture_3DUI,CGI3,ASM_HOM,Fixed 3DUI combination,+0.5 ASM +0.5 HOM
+3D__CGI3_ENT_HOM,3D_texture_3DUI,CGI3,ENT_HOM,Fixed 3DUI combination,-0.5 ENT +0.5 HOM
+HGT__AGB_H10,height_whole_point,AGB,H10,Height-layer mean,Trait mean in the 5–10% relative height layer
+HGT__AGB_H30,height_whole_point,AGB,H30,Height-layer mean,Trait mean in the 25–30% relative height layer
+HGT__AGB_H50,height_whole_point,AGB,H50,Height-layer mean,Trait mean in the 45–50% relative height layer
+HGT__AGB_H70,height_whole_point,AGB,H70,Height-layer mean,Trait mean in the 65–70% relative height layer
+HGT__AGB_H90,height_whole_point,AGB,H90,Height-layer mean,Trait mean in the 85–90% relative height layer
+HGT__PNC_H10,height_whole_point,PNC,H10,Height-layer mean,Trait mean in the 5–10% relative height layer
+HGT__PNC_H30,height_whole_point,PNC,H30,Height-layer mean,Trait mean in the 25–30% relative height layer
+HGT__PNC_H50,height_whole_point,PNC,H50,Height-layer mean,Trait mean in the 45–50% relative height layer
+HGT__PNC_H70,height_whole_point,PNC,H70,Height-layer mean,Trait mean in the 65–70% relative height layer
+HGT__PNC_H90,height_whole_point,PNC,H90,Height-layer mean,Trait mean in the 85–90% relative height layer
+HGT__LCC_H10,height_whole_point,LCC,H10,Height-layer mean,Trait mean in the 5–10% relative height layer
+HGT__LCC_H30,height_whole_point,LCC,H30,Height-layer mean,Trait mean in the 25–30% relative height layer
+HGT__LCC_H50,height_whole_point,LCC,H50,Height-layer mean,Trait mean in the 45–50% relative height layer
+HGT__LCC_H70,height_whole_point,LCC,H70,Height-layer mean,Trait mean in the 65–70% relative height layer
+HGT__LCC_H90,height_whole_point,LCC,H90,Height-layer mean,Trait mean in the 85–90% relative height layer
+HGT__CGI3_H10,height_whole_point,CGI3,H10,Height-layer mean,Trait mean in the 5–10% relative height layer
+HGT__CGI3_H30,height_whole_point,CGI3,H30,Height-layer mean,Trait mean in the 25–30% relative height layer
+HGT__CGI3_H50,height_whole_point,CGI3,H50,Height-layer mean,Trait mean in the 45–50% relative height layer
+HGT__CGI3_H70,height_whole_point,CGI3,H70,Height-layer mean,Trait mean in the 65–70% relative height layer
+HGT__CGI3_H90,height_whole_point,CGI3,H90,Height-layer mean,Trait mean in the 85–90% relative height layer
+HGT__AGB_mean,height_whole_point,AGB,mean,Whole-point trait statistic,Whole-point arithmetic mean
+HGT__AGB_max,height_whole_point,AGB,max,Whole-point trait statistic,Whole-point maximum
+HGT__AGB_min,height_whole_point,AGB,min,Whole-point trait statistic,Whole-point minimum
+HGT__AGB_std,height_whole_point,AGB,std,Whole-point trait statistic,Whole-point sample standard deviation
+HGT__PNC_mean,height_whole_point,PNC,mean,Whole-point trait statistic,Whole-point arithmetic mean
+HGT__PNC_max,height_whole_point,PNC,max,Whole-point trait statistic,Whole-point maximum
+HGT__PNC_min,height_whole_point,PNC,min,Whole-point trait statistic,Whole-point minimum
+HGT__PNC_std,height_whole_point,PNC,std,Whole-point trait statistic,Whole-point sample standard deviation
+HGT__LCC_mean,height_whole_point,LCC,mean,Whole-point trait statistic,Whole-point arithmetic mean
+HGT__LCC_max,height_whole_point,LCC,max,Whole-point trait statistic,Whole-point maximum
+HGT__LCC_min,height_whole_point,LCC,min,Whole-point trait statistic,Whole-point minimum
+HGT__LCC_std,height_whole_point,LCC,std,Whole-point trait statistic,Whole-point sample standard deviation
+HGT__CGI3_mean,height_whole_point,CGI3,mean,Whole-point trait statistic,Whole-point arithmetic mean
+HGT__CGI3_max,height_whole_point,CGI3,max,Whole-point trait statistic,Whole-point maximum
+HGT__CGI3_min,height_whole_point,CGI3,min,Whole-point trait statistic,Whole-point minimum
+HGT__CGI3_std,height_whole_point,CGI3,std,Whole-point trait statistic,Whole-point sample standard deviation

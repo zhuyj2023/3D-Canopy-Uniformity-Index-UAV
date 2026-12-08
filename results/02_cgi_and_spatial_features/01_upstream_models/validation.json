@@ -1,0 +1,11 @@
+{
+  "splits": 100,
+  "plots_per_split": 56,
+  "development_plots_per_split": 39,
+  "test_plots_per_split": 17,
+  "plot_stage_predictions": 16800,
+  "outer_predictions_matched": 20400,
+  "max_abs_outer_prediction_difference": 0.0,
+  "development_crossfit": "3 grouped folds in each 39-plot development split",
+  "crossfit_count_tuning": "3 grouped subfolds entirely inside the 26 development plots of each model"
+}

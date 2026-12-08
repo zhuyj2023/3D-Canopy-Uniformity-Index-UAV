@@ -1,0 +1,11 @@
+{
+  "updated_methods": [
+    "random_50",
+    "random_budget_matched"
+  ],
+  "replaced_scores": 9600,
+  "other_model_scores_preserved": 38400,
+  "paired_difference": "full-feature EAL minus full-feature random control",
+  "support": "Identical 100 partitions of 39 development plots and 17 held-out plots",
+  "corrected_confidence_interval": "mean difference +/- t(0.975,99) * SD * sqrt(1/100 + 17/39)"
+}

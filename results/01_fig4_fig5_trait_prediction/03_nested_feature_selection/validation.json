@@ -1,0 +1,11 @@
+{
+  "outer_splits": 100,
+  "development_plots_per_split": 39,
+  "test_plots_per_split": 17,
+  "inner_folds": 3,
+  "inner_queries_checked": 900000,
+  "outer_queries_checked": 300000,
+  "heldout_stage_predictions_checked": 244800,
+  "fig4_previous_model_scores_retained": 43200,
+  "matched_fig4_and_fig5_adaptive_scores": 16
+}

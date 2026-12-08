@@ -1,0 +1,18 @@
+{
+  "split": 74,
+  "model_sha256": "a62e976dcf6c4c92399a2ca51bc771167fe0d758afa31544a9facd120f686487",
+  "point_manifest_sha256": "b13983d2f643a05b91bdd8ec20a93a9073875bdfbd47da08ac6400e541fc5798",
+  "metadata_sha256": {
+    "stage_features.csv": "a9f3f7e6e2199f477f4dfc653add6147428f03136c6c549d732afeab7ec66580",
+    "CGI_weights.csv": "5720700c1623f6337650c7dcff05cd96b60d4ca4e646d6f84a3085b1973e7988"
+  },
+  "xy_m": 0.013,
+  "z_m": 0.01,
+  "gray_levels": 256,
+  "tables_sha256": {
+    "stage_features.csv": "2f477b0e8590ffc510193bced420e4355e476f473281f4c393725cd931cfaac5",
+    "stage_features_raw.csv": "da6f3fd36c7f69f84e1bd7d127179b11d6bee780c15aa48b25cb5b7344ea6c1d",
+    "train_scalers.csv": "c40a19ba57f9db8aa9135d27e71297b810315d736b16ffec9d102d9f1d138984",
+    "whole_point_statistics.csv": "955bb4ed20628ce4b3a9f91edba6e884c77e291f7873f4d4bd19893ce384f00c"
+  }
+}

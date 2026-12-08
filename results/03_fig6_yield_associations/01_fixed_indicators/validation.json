@@ -1,0 +1,20 @@
+{
+  "n_splits": 100,
+  "heldout_stage_records": 5100,
+  "averaged_plot_stage_records": 168,
+  "plots_per_stage": {
+    "V6": 56,
+    "V12": 56,
+    "R2": 56
+  },
+  "minimum_heldout_folds": 23,
+  "maximum_heldout_folds": 41,
+  "feature_groups": {
+    "3D_texture_3DUI": 32,
+    "height_whole_point": 36
+  },
+  "holm_family_size": 68,
+  "n_associations": 408,
+  "undefined_r": 0,
+  "whole_point_sha256": "a66ad2bc2b237949732e50556373f291659fa4168d9ba8430fdaa84b9b36b824"
+}

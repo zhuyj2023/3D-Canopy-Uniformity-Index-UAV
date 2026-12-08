@@ -1,0 +1,29 @@
+{
+  "stage_records": 5100,
+  "splits": 100,
+  "holdout_plots_per_split": 17,
+  "original_plot_stage_files": 168,
+  "original_raw_points": 23644690,
+  "ddof": 1,
+  "point_prediction_max_abs_audit_difference": 0.0,
+  "cpu_gpu_bitwise_equal_on_audit_points": true,
+  "statistics": [
+    "HGT__AGB_mean",
+    "HGT__AGB_max",
+    "HGT__AGB_min",
+    "HGT__AGB_std",
+    "HGT__PNC_mean",
+    "HGT__PNC_max",
+    "HGT__PNC_min",
+    "HGT__PNC_std",
+    "HGT__LCC_mean",
+    "HGT__LCC_max",
+    "HGT__LCC_min",
+    "HGT__LCC_std",
+    "HGT__CGI3_mean",
+    "HGT__CGI3_max",
+    "HGT__CGI3_min",
+    "HGT__CGI3_std"
+  ],
+  "elapsed_seconds": 100.19200020004064
+}

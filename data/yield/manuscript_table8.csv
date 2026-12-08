@@ -1,0 +1,8 @@
+model,mean_R2,mean_RMSE_kg_ha,pooled56_R2,pooled56_RMSE_kg_ha
+Direct forecast,0.4479,1486.62,0.5105,1484.22
+RF baseline,0.3407,1601.34,0.5650,1399.15
+RF + CGI,0.5407,1346.68,0.6553,1245.37
+RF + LiDAR geometry,0.4902,1414.82,0.6055,1332.35
+RF + height-layer means,0.5787,1296.00,0.6520,1251.40
+RF + matched 2D GLCM,0.5855,1287.88,0.6589,1238.84
+RF + 3DUI,0.5903,1279.98,0.6550,1245.97

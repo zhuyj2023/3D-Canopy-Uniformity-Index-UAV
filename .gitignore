@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+work/
+rebuilt/
+data/02_data/
+results/02_cgi_and_spatial_features/01_upstream_models/models/
+code/ideal.py

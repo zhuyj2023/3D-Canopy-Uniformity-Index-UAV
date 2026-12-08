@@ -1,0 +1,49 @@
+﻿stage,method,feature_family,trait,n_features,mean_abs_r
+R2,Partial Pearson,3D_texture_3DUI,AGB,8,0.0763422919603812
+R2,Partial Pearson,3D_texture_3DUI,CGI3,8,0.05074773087735787
+R2,Partial Pearson,3D_texture_3DUI,LCC,8,0.058037453168889044
+R2,Partial Pearson,3D_texture_3DUI,PNC,8,0.05148867318792955
+R2,Partial Pearson,height_whole_point,AGB,9,0.21035489669642468
+R2,Partial Pearson,height_whole_point,CGI3,9,0.34728561142950903
+R2,Partial Pearson,height_whole_point,LCC,9,0.35899305056927067
+R2,Partial Pearson,height_whole_point,PNC,9,0.2131666024430401
+R2,Pearson,3D_texture_3DUI,AGB,8,0.29193600596569824
+R2,Pearson,3D_texture_3DUI,CGI3,8,0.1756135446843117
+R2,Pearson,3D_texture_3DUI,LCC,8,0.17115566554270448
+R2,Pearson,3D_texture_3DUI,PNC,8,0.16939469766152002
+R2,Pearson,height_whole_point,AGB,9,0.6410465833651796
+R2,Pearson,height_whole_point,CGI3,9,0.8269565719815204
+R2,Pearson,height_whole_point,LCC,9,0.8184032664647038
+R2,Pearson,height_whole_point,PNC,9,0.3966986214758936
+V12,Partial Pearson,3D_texture_3DUI,AGB,8,0.32720826213841325
+V12,Partial Pearson,3D_texture_3DUI,CGI3,8,0.3680562288649905
+V12,Partial Pearson,3D_texture_3DUI,LCC,8,0.4033682254528038
+V12,Partial Pearson,3D_texture_3DUI,PNC,8,0.3313833179441657
+V12,Partial Pearson,height_whole_point,AGB,9,0.19116355888589617
+V12,Partial Pearson,height_whole_point,CGI3,9,0.23261293635869892
+V12,Partial Pearson,height_whole_point,LCC,9,0.2908685078547524
+V12,Partial Pearson,height_whole_point,PNC,9,0.11548358129221516
+V12,Pearson,3D_texture_3DUI,AGB,8,0.5319476507608857
+V12,Pearson,3D_texture_3DUI,CGI3,8,0.5660227836472692
+V12,Pearson,3D_texture_3DUI,LCC,8,0.569176314024043
+V12,Pearson,3D_texture_3DUI,PNC,8,0.646579391438642
+V12,Pearson,height_whole_point,AGB,9,0.5736573211264385
+V12,Pearson,height_whole_point,CGI3,9,0.6136333554963691
+V12,Pearson,height_whole_point,LCC,9,0.657422907567141
+V12,Pearson,height_whole_point,PNC,9,0.32852140890627546
+V6,Partial Pearson,3D_texture_3DUI,AGB,8,0.13668526377247997
+V6,Partial Pearson,3D_texture_3DUI,CGI3,8,0.15802201285899373
+V6,Partial Pearson,3D_texture_3DUI,LCC,8,0.15940139778898166
+V6,Partial Pearson,3D_texture_3DUI,PNC,8,0.19265533878503688
+V6,Partial Pearson,height_whole_point,AGB,9,0.17697094396301702
+V6,Partial Pearson,height_whole_point,CGI3,9,0.25384246910965563
+V6,Partial Pearson,height_whole_point,LCC,9,0.21896475616863087
+V6,Partial Pearson,height_whole_point,PNC,9,0.17447711162952997
+V6,Pearson,3D_texture_3DUI,AGB,8,0.2002021633146393
+V6,Pearson,3D_texture_3DUI,CGI3,8,0.25408206190576965
+V6,Pearson,3D_texture_3DUI,LCC,8,0.2406345855322344
+V6,Pearson,3D_texture_3DUI,PNC,8,0.31338454870139654
+V6,Pearson,height_whole_point,AGB,9,0.3814818639628773
+V6,Pearson,height_whole_point,CGI3,9,0.4381945480322661
+V6,Pearson,height_whole_point,LCC,9,0.42523312357269055
+V6,Pearson,height_whole_point,PNC,9,0.13729463108005446

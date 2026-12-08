@@ -1,0 +1,5 @@
+Target (RMSE unit),Individual AL,R²,RMSE,Ensemble,R²,RMSE
+AGB (kg/ha),IRDM,0.92,1394.95,EAL,0.95,1113.80
+LCC (μg/cm²),Greedy-XY,0.64,8.23,EAL,0.69,7.72
+PNC (%),Ideal,0.71,0.25,EAL,0.77,0.22
+Yield (kg/ha),IRDM,0.26,1730.53,EAL,0.45,1477.72

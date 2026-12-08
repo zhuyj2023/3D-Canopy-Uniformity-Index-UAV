@@ -1,0 +1,38 @@
+{
+  "splits": 100,
+  "stage_rows": 16800,
+  "plot_stage_files": 168,
+  "original_fused_points": 23644690,
+  "texture_columns": 16,
+  "height_layer_columns": 20,
+  "geometry_columns": 2,
+  "voxel_spacing_m": [
+    0.013,
+    0.013,
+    0.01
+  ],
+  "quantization_levels": 256,
+  "directions": 13,
+  "empty_layer_cells": 0,
+  "max_raw_and_standardized_geometry_abs_difference": 0.0,
+  "max_abs_training_standardized_texture_mean": 7.94031507211912e-13,
+  "max_training_standardized_texture_sd_difference": 4.440892098500626e-16,
+  "recomputation_check": {
+    "packed_forest_prediction_max_abs_difference": 0.0,
+    "cgi_max_abs_differences_by_split_and_file": {
+      "by_split/001/stage_features.csv": 0.0,
+      "by_split/001/CGI_weights.csv": 0.0,
+      "by_split/046/stage_features.csv": 0.0,
+      "by_split/046/CGI_weights.csv": 0.0
+    },
+    "split": 1,
+    "cpu_spatial_max_abs_differences_by_file": {
+      "stage_features.csv": 0.0,
+      "stage_features_raw.csv": 0.0,
+      "train_scalers.csv": 0.0,
+      "whole_point_statistics.csv": 0.0
+    },
+    "raw_plot_stage_source_id_verified": 1,
+    "checked_raw_point_rows": 157660
+  }
+}

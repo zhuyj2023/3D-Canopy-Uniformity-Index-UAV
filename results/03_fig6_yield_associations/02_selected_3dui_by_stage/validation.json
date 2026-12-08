@@ -1,0 +1,14 @@
+{
+  "selection_method": "unique_pooled",
+  "split_count": 100,
+  "stage_count": 3,
+  "candidates_per_split": 144,
+  "selected_model_features": 2000,
+  "distinct_selected_indicators": 72,
+  "actual_top20_verified_in_every_split": true,
+  "test_plots_per_split_and_stage": 17,
+  "training_al_plots_min": 37,
+  "training_al_plots_max": 39,
+  "test_undefined_correlations": 15,
+  "both_groups_same_test_plots": true
+}

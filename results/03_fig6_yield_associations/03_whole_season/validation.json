@@ -1,0 +1,13 @@
+{
+  "selection_method": "unique_pooled",
+  "n_splits": 100,
+  "n_test_plots": 17,
+  "n_stages_averaged_within_plot": 3,
+  "yield_observations_per_plot": 1,
+  "n_actual_3dui_per_split": 20,
+  "existing_training_selected_bindings_reused": true,
+  "n_feature_correlations": 4000,
+  "n_undefined_test": 5,
+  "avg_paired_abs_r_difference": -0.03035078137456203,
+  "higher_3dui_splits": 35
+}

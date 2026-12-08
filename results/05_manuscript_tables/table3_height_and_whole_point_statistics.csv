@@ -1,0 +1,10 @@
+Feature name,Definition
+T_H10_height_layer_mean,"Mean trait value in layer 2, corresponding to 5%–10% of the point cloud’s vertical range"
+T_H30_height_layer_mean,"Mean trait value in layer 6, corresponding to 25%–30% of the vertical range"
+T_H50_height_layer_mean,"Mean trait value in layer 10, corresponding to 45%–50% of the vertical range"
+T_H70_height_layer_mean,"Mean trait value in layer 14, corresponding to 65%–70% of the vertical range"
+T_H90_height_layer_mean,"Mean trait value in layer 18, corresponding to 85%–90% of the vertical range"
+T_points_mean,Mean trait value of all retained points
+T_points_max,Maximum trait value among all retained points
+T_points_min,Minimum trait value among all retained points
+T_points_std,Sample standard deviation of trait values among all retained points

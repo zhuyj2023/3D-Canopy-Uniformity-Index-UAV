@@ -1,0 +1,16 @@
+﻿target,requested_count,splits
+AGB,4,33
+AGB,8,39
+AGB,12,28
+LCC,4,26
+LCC,8,6
+LCC,12,15
+LCC,16,53
+PNC,4,4
+PNC,8,29
+PNC,12,25
+PNC,16,42
+yield,4,27
+yield,8,27
+yield,12,25
+yield,16,21
